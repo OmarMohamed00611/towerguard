@@ -1,0 +1,16 @@
+{
+ "Rule (baseline)": {
+  "failures": 64,
+  "caught": 61,
+  "detect_rate": 0.953125,
+  "median_lead_h": 22.0,
+  "false_alarms_per_tower_week": 0.525
+ },
+ "Gradient Boosting": {
+  "failures": 64,
+  "caught": 60,
+  "detect_rate": 0.9375,
+  "median_lead_h": 22.5,
+  "false_alarms_per_tower_week": 0.175
+ }
+}
